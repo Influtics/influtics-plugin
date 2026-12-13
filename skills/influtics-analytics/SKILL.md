@@ -1,6 +1,6 @@
 ---
 name: influtics-analytics
-description: Query Influtics influencer analytics across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — totals, daily breakdowns, dashboard metrics, campaign details and performance. Use when the user asks how campaigns performed, for campaign details, top videos, views by platform, engagement, CPM, or any stats over a date range.
+description: Query Influtics influencer analytics across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — real-time plus full history: totals, daily breakdowns, dashboard metrics, campaign details and performance. Use when the user asks how campaigns performed, for campaign details, top videos, views by platform, engagement, CPM, trends over time, or any stats over a date range.
 license: MIT
 metadata:
   author: influtics
@@ -11,6 +11,10 @@ metadata:
 
 Answer analytics questions in plain language across all 11 supported networks: TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee. Pick the right tool; the user
 never needs to know tool names.
+
+## History, not just now
+
+Metrics are stored with full history — not just the current snapshot. Every tracked video keeps daily increments (views/likes/saves added per day), so you can query any date range, compare periods, and chart trends over time. Use `get_analytics_by_day` for the time series, `get_analytics_overview` for range totals, `get_analytics_for_date` for a point-in-time snapshot, and `get_dashboard_metrics` for 30-day stats.
 
 ## Tools (via `influtics` MCP server)
 

@@ -4,13 +4,13 @@ Server: `influtics` (`https://mcp.influtics.com/mcp`, Streamable HTTP, OAuth).
 
 Supported networks (11): TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee. Use `platform` filters with these values (e.g. `["tiktok"]`, `["instagram", "youtube"]`).
 
-## Analytics
+## Analytics — real-time plus history
 
-- `get_dashboard_metrics()` — Headline KPIs: total views, CPM, 30-day stats.
-- `get_analytics_overview({ from: "YYYY-MM-DD", to: "YYYY-MM-DD", platform?: string[], campaign?: string })` — Aggregated totals for a range.
+- `get_dashboard_metrics()` — Headline KPIs: total views, CPM, 30-day stats (history included).
+- `get_analytics_overview({ from: "YYYY-MM-DD", to: "YYYY-MM-DD", platform?: string[], campaign?: string })` — Aggregated totals for any historical range.
   Example: `get_analytics_overview({ from: "2026-11-01", to: "2026-11-22" })`
-- `get_analytics_by_day({ from, to, platform? })` — Daily breakdown of views, likes, saves.
-- `get_analytics_for_date({ date: "YYYY-MM-DD" })` — Video-level rows for one date.
+- `get_analytics_by_day({ from, to, platform? })` — Daily increments time series: views, likes, saves added per day. Use for history charts and momentum.
+- `get_analytics_for_date({ date: "YYYY-MM-DD" })` — Point-in-time snapshot: video-level rows for one historical date.
 
 ## Campaigns
 
