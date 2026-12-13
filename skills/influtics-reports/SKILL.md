@@ -1,6 +1,6 @@
 ---
 name: influtics-reports
-description: Create, list, and query Influtics shared reports — saved filter sets with shareable public links. Use when the user wants a client-ready link, saved view, KPI totals for a report, or paginated video rows from a report.
+description: Create, list, and query Influtics shared reports across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — saved filter sets with shareable public links. Use when the user wants a client-ready link, saved view, KPI totals for a report, or paginated video rows from a report.
 license: MIT
 metadata:
   author: influtics
@@ -9,7 +9,7 @@ metadata:
 
 # Influtics — Shared Reports
 
-Shared reports are saved filter sets with a public read-only link. Clients can
+Shared reports are saved filter sets with a public read-only link spanning all 11 networks (TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee). Clients can
 view stats without an Influtics login.
 
 ## Tools (via `influtics` MCP server)

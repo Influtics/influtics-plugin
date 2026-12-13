@@ -2,6 +2,8 @@
 
 Server: `influtics` (`https://mcp.influtics.com/mcp`, Streamable HTTP, OAuth).
 
+Supported networks (11): TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — reports can filter by any of these.
+
 ## Shared Reports
 
 - `create_shared_report({ name, filters })` — Create a saved filter set.

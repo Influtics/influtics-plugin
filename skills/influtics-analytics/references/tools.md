@@ -2,6 +2,8 @@
 
 Server: `influtics` (`https://mcp.influtics.com/mcp`, Streamable HTTP, OAuth).
 
+Supported networks (11): TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee. Use `platform` filters with these values (e.g. `["tiktok"]`, `["instagram", "youtube"]`).
+
 ## Analytics
 
 - `get_dashboard_metrics()` — Headline KPIs: total views, CPM, 30-day stats.
