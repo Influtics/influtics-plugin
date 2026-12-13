@@ -29,7 +29,14 @@ Connect your Influtics influencer marketing data to Grok Build, Claude, Cursor, 
 }
 ```
 
-**Claude Code:**
+**Claude Code:** native plugin via our marketplace (skills + MCP together):
+
+```bash
+claude plugin marketplace add Influtics/influtics-plugin
+claude plugin install influtics@influtics
+```
+
+Or MCP-only (any MCP client):
 
 ```bash
 claude mcp add influtics --transport streamable-http https://mcp.influtics.com/mcp
@@ -50,12 +57,16 @@ Then: sign in in the browser window → select organization → ask about your d
 
 ```text
 influtics-plugin/
-├── plugin.json
-├── mcp.json
-├── skills/
+├── plugin.json                 # Agent Plugins (Open Plugins) manifest
+├── mcp.json                    # Agent Plugins MCP (streamable-http)
+├── skills/                     # shared by both formats
 │   ├── influtics-track/SKILL.md        # track/untrack/list/stats + blogger lookup
 │   ├── influtics-analytics/SKILL.md   # totals, daily, dashboard, campaigns
 │   └── influtics-reports/SKILL.md     # shared reports + public links
+├── .claude-plugin/
+│   ├── plugin.json             # Claude Code manifest
+│   └── marketplace.json        # Claude Code marketplace (this repo)
+├── .mcp.json                   # Claude Code MCP (type http)
 ├── LICENSE
 └── README.md
 ```

@@ -1,0 +1,15 @@
+{
+  "name": "influtics",
+  "description": "Influtics influencer-marketing plugins",
+  "owner": {
+    "name": "Influtics",
+    "url": "https://www.influtics.com"
+  },
+  "plugins": [
+    {
+      "name": "influtics",
+      "source": "./",
+      "description": "Track influencer videos, UGC & creators — query analytics, share reports via MCP"
+    }
+  ]
+}

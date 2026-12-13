@@ -1,0 +1,21 @@
+{
+  "name": "influtics",
+  "version": "1.0.0",
+  "description": "Track influencer videos, UGC & creators — query analytics, share reports via MCP",
+  "author": {
+    "name": "Influtics",
+    "url": "https://www.influtics.com"
+  },
+  "homepage": "https://www.influtics.com/integrations/mcp",
+  "privacyPolicyUrl": "https://influtics.com/privacy",
+  "repository": "https://github.com/Influtics/influtics-plugin",
+  "license": "MIT",
+  "keywords": [
+    "influencer-marketing",
+    "analytics",
+    "ugc",
+    "creators",
+    "campaigns",
+    "mcp"
+  ]
+}
