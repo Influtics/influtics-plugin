@@ -1,6 +1,6 @@
 ---
 name: influtics-analytics
-description: Query Influtics influencer analytics — totals, daily breakdowns, dashboard metrics, and campaign performance. Use when the user asks how campaigns performed, top videos, views by platform, engagement, CPM, or any stats over a date range.
+description: Query Influtics influencer analytics — totals, daily breakdowns, dashboard metrics, campaign details and performance. Use when the user asks how campaigns performed, for campaign details, top videos, views by platform, engagement, CPM, or any stats over a date range.
 license: MIT
 metadata:
   author: influtics
