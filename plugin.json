@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "influtics",
   "version": "1.0.0",
-  "description": "Track influencer videos, query campaign analytics, and share reports from Influtics directly in your AI assistant.",
+  "description": "Track single influencer videos by URL and full creator profiles across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — query campaign analytics and share reports from Influtics directly in your AI assistant.",
   "author": {
     "name": "Influtics",
     "url": "https://www.influtics.com"
@@ -15,8 +15,15 @@
     "analytics",
     "ugc",
     "tiktok",
-    "youtube",
     "instagram",
+    "youtube",
+    "facebook",
+    "threads",
+    "telegram",
+    "pinterest",
+    "vk",
+    "creators",
+    "bloggers",
     "campaigns",
     "mcp"
   ]

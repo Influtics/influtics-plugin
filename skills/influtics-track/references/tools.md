@@ -18,6 +18,7 @@ Server: `influtics` (`https://mcp.influtics.com/mcp`, Streamable HTTP, OAuth).
 
 ## Notes
 
-- Supported: TikTok, YouTube, Instagram + 8 more networks, same URL flow.
+- Supported (11): TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — same URL flow for single videos.
+- Two modes: single videos by URL via `track_video`; full creator profiles tracked in the Influtics dashboard, queried here via `list_tracked_videos` / `get_video_stats` / `get_blogger_details`.
 - `youtu.be` short links are accepted as-is.
 - If a video is unknown, `track_video` first, then query stats.

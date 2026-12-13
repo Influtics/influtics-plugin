@@ -1,6 +1,6 @@
 ---
 name: influtics-track
-description: Track and manage influencer videos in Influtics by URL across TikTok, YouTube, Instagram and 8 more networks. Use when the user wants to track a video, untrack a video, update video metadata, list tracked videos, get video stats, or look up a blogger/creator profile.
+description: Track single influencer videos by URL and full creator profiles in Influtics across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee. Use when the user wants to track a video, track a creator account, untrack a video, update video metadata, list tracked videos, get video stats, or look up a blogger/creator profile.
 license: MIT
 metadata:
   author: influtics
@@ -13,7 +13,12 @@ Use the Influtics MCP server to track influencer content. Auth is OAuth in the
 browser — the user signs in with their Influtics account and picks an
 organization. Never ask for API keys or passwords.
 
-Supported networks: TikTok, YouTube, Instagram, and 8 more (same flow for all).
+Supported networks (11): TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — same flow for all.
+
+## Two tracking modes
+
+1. **Single videos by URL (via MCP):** paste any video/post URL → `track_video` registers it and starts collecting stats.
+2. **Full creator profiles (via Influtics dashboard):** track a whole creator account once — every current and future video flows into the same analytics. Query anything tracked (single videos and creator videos alike) here via `list_tracked_videos`, `get_video_stats`, and `get_blogger_details`.
 
 ## Tools (via `influtics` MCP server)
 
