@@ -1,0 +1,52 @@
+# Influtics Plugin
+
+Connect your Influtics influencer marketing data to Grok Build, Claude, Cursor, Codex, and any MCP-compatible AI assistant.
+
+- **MCP server:** `https://mcp.influtics.com/mcp` (Streamable HTTP, OAuth — sign in with your Influtics account, pick an organization)
+- **Standard:** [Agent Plugins 1.0.0](https://agent-plugins.org/specification) (`plugin.json` + `mcp.json` + `skills/`)
+- **18 tools:** video tracking, blogger insights, analytics, campaigns, account, shared reports
+
+## Install
+
+**Grok Build:** submit this repo URL at `https://grok-build.directory/plugins/new` (Auto → GitHub), or install manually:
+
+```json
+{
+  "mcpServers": {
+    "influtics": {
+      "type": "streamable-http",
+      "url": "https://mcp.influtics.com/mcp"
+    }
+  }
+}
+```
+
+**Claude Code:**
+
+```bash
+claude mcp add influtics --transport streamable-http https://mcp.influtics.com/mcp
+```
+
+Then: sign in in the browser window → select organization → ask about your data.
+
+## Try
+
+- "Connect me to the Influtics MCP server and show me my top performing tracked videos this month."
+- "Show me totals and top 5 videos from the Q3 launch shared report."
+- "Track this TikTok https://www.tiktok.com/@user/video/123"
+
+## Layout
+
+```text
+influtics-plugin/
+├── plugin.json
+├── mcp.json
+├── skills/
+│   ├── influtics-track/SKILL.md        # track/untrack/list/stats + blogger lookup
+│   ├── influtics-analytics/SKILL.md   # totals, daily, dashboard, campaigns
+│   └── influtics-reports/SKILL.md     # shared reports + public links
+├── LICENSE
+└── README.md
+```
+
+Follows the [Open Plugins / Agent Plugins](https://agent-plugins.org) standard scanned by grok-build.directory: fixed `skills/` location, `SKILL.md` per skill, remote `mcp.json` with no embedded secrets.

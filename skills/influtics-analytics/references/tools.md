@@ -1,0 +1,30 @@
+# Influtics MCP tools — analytics reference
+
+Server: `influtics` (`https://mcp.influtics.com/mcp`, Streamable HTTP, OAuth).
+
+## Analytics
+
+- `get_dashboard_metrics()` — Headline KPIs: total views, CPM, 30-day stats.
+- `get_analytics_overview({ from: "YYYY-MM-DD", to: "YYYY-MM-DD", platform?: string[], campaign?: string })` — Aggregated totals for a range.
+  Example: `get_analytics_overview({ from: "2026-11-01", to: "2026-11-22" })`
+- `get_analytics_by_day({ from, to, platform? })` — Daily breakdown of views, likes, saves.
+- `get_analytics_for_date({ date: "YYYY-MM-DD" })` — Video-level rows for one date.
+
+## Campaigns
+
+- `list_campaigns()` — Campaign list with aggregated stats.
+- `get_campaign_details(campaign_id)` — Detailed performance breakdown.
+
+## Account
+
+- `get_account_info()` — Organization info, subscription, usage.
+- `check_limits()` — Rate limits and API key usage.
+
+## Example flows
+
+- Top TikTok this month:
+  1. `get_analytics_overview({ from: "<month-start>", to: "<today>" })`
+  2. `list_tracked_videos({ sort_field: "views", platform: ["tiktok"], page_size: 3 })`
+- Campaign comparison:
+  1. `list_campaigns()`
+  2. `get_campaign_details(id)` for each candidate.

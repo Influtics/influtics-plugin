@@ -1,0 +1,46 @@
+---
+name: influtics-track
+description: Track and manage influencer videos in Influtics by URL across TikTok, YouTube, Instagram and 8 more networks. Use when the user wants to track a video, untrack a video, update video metadata, list tracked videos, get video stats, or look up a blogger/creator profile.
+license: MIT
+metadata:
+  author: influtics
+  version: "1.0"
+---
+
+# Influtics — Video Tracking
+
+Use the Influtics MCP server to track influencer content. Auth is OAuth in the
+browser — the user signs in with their Influtics account and picks an
+organization. Never ask for API keys or passwords.
+
+Supported networks: TikTok, YouTube, Instagram, and 8 more (same flow for all).
+
+## Tools (via `influtics` MCP server)
+
+- `track_video` — Start tracking videos by URL (up to 10 per call). Input: list of video/post URLs.
+- `untrack_video` — Stop tracking a video.
+- `update_videos_by_url` — Edit video metadata (notes, campaign, tags, budget, status) by URL.
+- `list_tracked_videos` — Paginated list with sorting & filtering. Supports `sort_field` (e.g. `views`), `platform` filter (e.g. `["tiktok"]`), `page_size`.
+- `get_video_stats` — Performance stats for one tracked video (views, likes, comments, reposts, engagement rate).
+- `get_blogger_details` — Creator profile & audience metrics by username + platform.
+
+## Workflow
+
+1. If the user pastes a video/post URL, call `track_video` with that URL.
+   Example user request: "Track this TikTok https://www.tiktok.com/@user/video/123".
+2. To answer "what am I tracking?", call `list_tracked_videos` with the
+   requested sort/filter. Default to `page_size: 10`, `sort_field: "views"` when
+   the user says "top".
+3. To answer "how did this video do?", resolve the URL to a tracked video via
+   `list_tracked_videos` or `get_video_stats` directly.
+4. For creator questions ("who is this blogger, what's their engagement?"),
+   call `get_blogger_details`.
+
+See [tools reference](references/tools.md) for argument shapes and examples.
+
+## Rules
+
+- Never invent view/like counts. Always call a tool and quote what it returns.
+- If a video is not tracked yet, offer to track it first with `track_video`.
+- Keep URL handling exact — pass the full URL the user gave, including
+  `youtu.be` short links.

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "influtics",
+  "version": "1.0.0",
+  "description": "Track influencer videos, query campaign analytics, and share reports from Influtics directly in your AI assistant.",
+  "author": {
+    "name": "Influtics",
+    "url": "https://www.influtics.com"
+  },
+  "homepage": "https://www.influtics.com/integrations/mcp",
+  "repository": "https://github.com/Influtics/influtics-plugin",
+  "license": "MIT",
+  "keywords": [
+    "influencer-marketing",
+    "analytics",
+    "ugc",
+    "tiktok",
+    "youtube",
+    "instagram",
+    "campaigns",
+    "mcp"
+  ]
+}

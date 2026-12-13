@@ -1,0 +1,61 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate plugin.json is closed-schema conformant
+        run: |
+          python3 - <<'PY'
+          import json, re, sys
+          p = json.load(open('plugin.json'))
+          allowed = {"$schema","name","version","description","author","homepage","repository","license","keywords","extensions"}
+          unknown = set(p) - allowed
+          assert not unknown, f"unknown top-level fields in plugin.json: {unknown}"
+          assert p["$schema"] == "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json", "bad $schema"
+          assert re.fullmatch(r'[a-z0-9]+(?:[.-][a-z0-9]+)*', p["name"]), f"bad name: {p['name']}"
+          assert 1 <= len(p["name"]) <= 64, "name length"
+          assert "--" not in p["name"] and ".." not in p["name"], "name repetition"
+          print("plugin.json OK:", p["name"])
+          PY
+
+      - name: Validate mcp.json
+        run: |
+          python3 - <<'PY'
+          import json
+          m = json.load(open('mcp.json'))
+          assert m["$schema"] == "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json", "bad $schema"
+          assert isinstance(m["mcpServers"], dict) and m["mcpServers"], "mcpServers must be non-empty object"
+          for srv, cfg in m["mcpServers"].items():
+            assert cfg["type"] in ("stdio","streamable-http","sse"), f"bad type for {srv}"
+            if cfg["type"] in ("streamable-http","sse"):
+              assert cfg["url"].startswith("https://"), f"remote MCP must be https: {srv}"
+              assert " " not in cfg["url"] and "#" not in cfg["url"], f"bad url for {srv}"
+          print("mcp.json OK:", list(m["mcpServers"]))
+          PY
+
+      - name: Validate skills
+        run: |
+          python3 - <<'PY'
+          import re, pathlib
+          skills = sorted(p for p in pathlib.Path('skills').iterdir() if p.is_dir())
+          assert skills, "no skills found"
+          for s in skills:
+            f = s / 'SKILL.md'
+            assert f.exists(), f"missing {f}"
+            text = f.read_text()
+            assert text.startswith('---'), f"{f} must start with frontmatter"
+            fm = text.split('---', 2)[1]
+            name = re.search(r'^name:\s*(.+)$', fm, re.M).group(1).strip()
+            desc = re.search(r'^description:\s*(.+)$', fm, re.M).group(1).strip()
+            assert name == s.name, f"name '{name}' must match directory '{s.name}'"
+            assert re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', name), f"bad skill name: {name}"
+            assert 1 <= len(desc) <= 1024 and len(desc) > 20, f"bad description in {f}"
+          print("skills OK:", [s.name for s in skills])
+          PY
