@@ -1,6 +1,6 @@
 ---
 name: influtics-analytics
-description: Query Influtics influencer analytics across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — real-time plus full history: totals, daily breakdowns, dashboard metrics, campaign details and performance. Use when the user asks how campaigns performed, for campaign details, top videos, views by platform, engagement, CPM, trends over time, or any stats over a date range.
+description: "Query Influtics influencer analytics across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — real-time plus full history: totals, daily breakdowns, dashboard metrics, campaign details and performance. Use when the user asks how campaigns performed, for campaign details, top videos, views by platform, engagement, CPM, trends over time, or any stats over a date range."
 license: MIT
 metadata:
   author: influtics
