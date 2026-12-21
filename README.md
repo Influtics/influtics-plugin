@@ -63,7 +63,8 @@ influtics-plugin/
 │   ├── influtics-track/SKILL.md        # track/untrack/list/stats + blogger lookup
 │   ├── influtics-analytics/SKILL.md   # totals, daily, dashboard, campaigns
 │   ├── influtics-reports/SKILL.md     # shared reports + public links
-│   └── influtics-api/SKILL.md         # direct REST API (api.influtics.com) + docs pointers
+│   ├── influtics-api/SKILL.md         # direct REST API (api.influtics.com) + docs pointers
+│   └── influtics-webhooks/SKILL.md    # receive + verify signed webhook deliveries
 ├── .claude-plugin/
 │   ├── plugin.json             # Claude Code manifest
 │   └── marketplace.json        # Claude Code marketplace (this repo)
