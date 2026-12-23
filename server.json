@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Influtics/influtics",
+  "title": "Influtics",
+  "description": "Track influencer videos & creators on 11 social platforms; history stats with daily increments.",
+  "repository": {
+    "url": "https://github.com/Influtics/influtics-plugin",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.influtics.com/mcp"
+    }
+  ]
+}
