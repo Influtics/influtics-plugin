@@ -1,6 +1,8 @@
 name: Publish to MCP Registry
 
 on:
+  push:
+    branches: [feat/mcp-registry-publish]
   workflow_dispatch:
 
 jobs:
