@@ -1,5 +1,7 @@
 # Influtics Plugin
 
+[![Glama MCP server](https://glama.ai/mcp/servers/Influtics/influtics-plugin/badge)](https://glama.ai/mcp/servers/Influtics/influtics-plugin) [![Influtics MCP connector](https://glama.ai/mcp/connectors/io.github.Influtics/influtics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Influtics/influtics)
+
 Connect your Influtics influencer marketing data to Grok Build, Claude, Cursor, Codex, and any MCP-compatible AI assistant.
 
 - **MCP server:** `https://mcp.influtics.com/mcp` (Streamable HTTP, OAuth — sign in with your Influtics account, pick an organization)
@@ -74,3 +76,12 @@ influtics-plugin/
 ```
 
 Follows the [Open Plugins / Agent Plugins](https://agent-plugins.org) standard scanned by grok-build.directory: fixed `skills/` location, `SKILL.md` per skill, remote `mcp.json` with no embedded secrets.
+
+## Listed on Glama
+
+The Influtics MCP server and connector are listed on Glama:
+
+- Server listing: https://glama.ai/mcp/servers/Influtics/influtics-plugin
+- Connector: https://glama.ai/mcp/connectors/io.github.Influtics/influtics
+
+On Glama you can browse the server's tools and check its quality score, or test the server online using [MCP Inspector](https://glama.ai/mcp/inspector).
