@@ -1,0 +1,10 @@
+{
+  "name": "influtics",
+  "description": "Track influencer videos and creators across 11 social platforms, query analytics with daily increments, and share reports.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "influtics": {
+      "httpUrl": "https://mcp.influtics.com/mcp"
+    }
+  }
+}

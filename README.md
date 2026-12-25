@@ -85,3 +85,16 @@ The Influtics MCP server and connector are listed on Glama:
 - Connector: https://glama.ai/mcp/connectors/io.github.Influtics/influtics
 
 On Glama you can browse the server's tools and check its quality score, or test the server online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
+## Gemini CLI extension
+
+This repository is also a Gemini CLI extension (`gemini-extension.json`), installable from the Gemini CLI extension gallery or directly with:
+
+```bash
+gemini extensions install https://github.com/Influtics/influtics-plugin
+```
+
+## Privacy and support
+
+- **Privacy Policy:** https://www.influtics.com/privacy/
+- **Support contact:** ceo@influtics.com (or https://www.influtics.com)
