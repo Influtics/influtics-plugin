@@ -5,7 +5,8 @@
   "description": "Track influencer videos, query analytics, share reports via MCP (Agent Plugins 1.0.0): track UGC & creators. Single videos by URL and full creator profiles across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — view creator profiles, campaign details, real-time plus full historical analytics.",
   "author": {
     "name": "Influtics",
-    "url": "https://www.influtics.com"
+    "url": "https://www.influtics.com",
+    "email": "ceo@influtics.com"
   },
   "homepage": "https://www.influtics.com/integrations/mcp",
   "repository": "https://github.com/Influtics/influtics-plugin",
