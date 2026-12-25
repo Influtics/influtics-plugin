@@ -86,6 +86,8 @@ The Influtics MCP server and connector are listed on Glama:
 
 On Glama you can browse the server's tools and check its quality score, or test the server online using [MCP Inspector](https://glama.ai/mcp/inspector).
 
+[![BestMCPServers](https://bestmcpservers.ai/badges/listed-light.svg)](https://bestmcpservers.ai)
+
 ## Gemini CLI extension
 
 This repository is also a Gemini CLI extension (`gemini-extension.json`), installable from the Gemini CLI extension gallery or directly with:
