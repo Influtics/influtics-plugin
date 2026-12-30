@@ -2,7 +2,7 @@
 
 Server: `influtics` (`https://mcp.influtics.com/mcp`, Streamable HTTP, OAuth).
 
-Supported networks (11): TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee. Use `platform` filters with these values (e.g. `["tiktok"]`, `["instagram", "youtube"]`).
+Supported networks (13): TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee, Twitch, MAX. Use `platform` filters with these values (e.g. `["tiktok"]`, `["instagram", "youtube"]`).
 
 ## Analytics — real-time plus history
 
