@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "influtics",
   "version": "1.0.0",
-  "description": "Track influencer videos, query analytics, share reports via MCP (Agent Plugins 1.0.0): track UGC & creators. Single videos by URL and full creator profiles across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — view creator profiles, campaign details, real-time plus full historical analytics.",
+  "description": "Track influencer videos, query analytics, share reports via MCP (Agent Plugins 1.0.0): track UGC & creators. Single videos by URL across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee, Twitch, MAX, plus full creator profiles where the platform supports them — view creator profiles, campaign details, real-time plus full historical analytics.",
   "author": {
     "name": "Influtics",
     "url": "https://www.influtics.com",
@@ -26,6 +26,8 @@
     "ok",
     "dzen",
     "likee",
+    "twitch",
+    "max",
     "creators",
     "bloggers",
     "campaigns",

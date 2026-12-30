@@ -1,6 +1,6 @@
 ---
 name: influtics-track
-description: Track single influencer videos by URL and full creator profiles in Influtics across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee. Use when the user wants to track a video, track a creator account, untrack a video, update video metadata, list tracked videos, get video stats, or look up a blogger/creator profile.
+description: Track single influencer videos by URL across TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee, Twitch, MAX in Influtics, plus full creator profiles where the platform supports them. Use when the user wants to track a video, track a creator account, untrack a video, update video metadata, list tracked videos, get video stats, or look up a blogger/creator profile.
 license: MIT
 metadata:
   author: influtics
@@ -13,7 +13,7 @@ Use the Influtics MCP server to track influencer content. Auth is OAuth in the
 browser — the user signs in with their Influtics account and picks an
 organization. Never ask for API keys or passwords.
 
-Supported networks (11): TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee — same flow for all.
+Supported networks (13): TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee, Twitch, MAX — the same URL flow for single videos on every one. Creator-account tracking (`track_account`) depends on the platform.
 
 ## Two tracking modes
 

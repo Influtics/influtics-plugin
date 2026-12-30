@@ -5,7 +5,7 @@
 Connect your Influtics influencer marketing data to Grok Build, Claude, Cursor, Codex, and any MCP-compatible AI assistant.
 
 - **MCP server:** `https://mcp.influtics.com/mcp` (Streamable HTTP, OAuth — sign in with your Influtics account, pick an organization)
-- **Platforms (11):** TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee
+- **Platforms (13):** TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee, Twitch, MAX — single videos by URL on all 13; creator-profile tracking where the platform API allows it
 - **Tracking modes:** single videos by URL (`track_video`) + full creator profiles (tracked in Influtics dashboard, queried here)
 - **Standard:** [Agent Plugins 1.0.0](https://agent-plugins.org/specification) (`plugin.json` + `mcp.json` + `skills/`)
 - **18 tools:** video tracking, creator profiles, analytics (real-time + history), campaign details, account, shared reports
