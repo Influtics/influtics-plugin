@@ -1,5 +1,7 @@
 # Influtics Plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-influtics-influtics-plugin-41cf23d3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-influtics-influtics-plugin-41cf23d3)
+
 [![Glama MCP server](https://glama.ai/mcp/servers/Influtics/influtics-plugin/badge)](https://glama.ai/mcp/servers/Influtics/influtics-plugin) [![Influtics MCP connector](https://glama.ai/mcp/connectors/io.github.Influtics/influtics/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Influtics/influtics)
 
 Connect your Influtics influencer marketing data to Grok Build, Claude, Cursor, Codex, and any MCP-compatible AI assistant.
